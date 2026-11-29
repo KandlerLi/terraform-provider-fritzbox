@@ -14,7 +14,7 @@ jobs:
     name: Go test
     runs-on: ubuntu-latest
     # The official image instead of actions/setup-go, which repo-infra's Actions allowlist doesn't include.
-    container: golang:1.27.4-bookworm@sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea
+    container: golang:1.27.4-bookworm@sha256:ce59b41415e2524ae99926fe1f37ce48ba8c194dcbd2a56a65436cdcefa2bd34
     steps:
       - name: Check out
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
