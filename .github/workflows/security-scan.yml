@@ -8,6 +8,6 @@ on:
 
 jobs:
   gitleaks:
-    uses: KandlerLi/gha-common/.github/workflows/gitleaks.yml@v1.2.0
+    uses: KandlerLi/gha-common/.github/workflows/gitleaks.yml@v2.1.1
     permissions:
       contents: read
